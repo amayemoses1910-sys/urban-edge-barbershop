@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Edge Barbershop - Gallery</title>
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" id="themeColorMeta" content="#111111">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            document.getElementById('themeColorMeta').setAttribute('content', '#1a1a1a');
+        } else {
+            document.getElementById('themeColorMeta').setAttribute('content', '#111111');
+        }
+    </script>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><h1>Urban Edge</h1></a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark/light mode">🌙</button></li>
+                </ul>
+                <div class="burger" id="burger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h2>Our Work</h2>
+        <p>Explore our professional portfolio featuring precision cuts, clean fades, line-ups, and expert styling.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="barber1.jpeg" alt="Sharp skin fade and curved design line-up">
+            </div>
+            <div class="gallery-item">
+                <img src="barber8.jpeg" alt="Barber giving a precise skin fade and line-up">
+            </div>
+            <div class="gallery-item">
+                <img src="barber3.jpeg" alt="Barber using clippers in front of mirror lights">
+            </div>
+            <div class="gallery-item">
+                <img src="barber4.jpeg" alt="Barber trimming hair of a client with styled pomp and beard">
+            </div>
+            <div class="gallery-item">
+                <img src="barber5.jpeg" alt="Side profile of a clean comb-over fade haircut">
+            </div>
+            <div class="gallery-item">
+                <img src="barber6.jpeg" alt="Barber styling hair with a comb">
+            </div>
+            <div class="gallery-item">
+                <img src="barber7.jpeg" alt="Textured curls with a sharp low skin fade">
+            </div>
+            <div class="gallery-item">
+                <img src="barber2.jpeg" alt="Short textured crop with a clean fade">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Urban Edge Barbershop. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

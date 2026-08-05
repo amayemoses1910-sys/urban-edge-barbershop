@@ -1,0 +1,319 @@
+:root {
+    --primary: #111111;
+    --accent: #d4af37;
+    --light: #f4f4f4;
+    --white: #ffffff;
+    --gray: #666666;
+    --card-bg: #ffffff;
+    --text-color: #111111;
+    --header-bg: #ffffff;
+    --nav-text: #111111;
+    --border-color: #cccccc;
+}
+
+[data-theme="dark"] {
+    --primary: #f4f4f4;
+    --accent: #d4af37;
+    --light: #121212;
+    --white: #1e1e1e;
+    --gray: #aaaaaa;
+    --card-bg: #1e1e1e;
+    --text-color: #f4f4f4;
+    --header-bg: #1a1a1a;
+    --nav-text: #ffffff;
+    --border-color: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+[data-theme="dark"] body {
+    background-color: #121212 !important;
+    color: #f4f4f4 !important;
+}
+
+[data-theme="dark"] .feature-card, 
+[data-theme="dark"] .team-card, 
+[data-theme="dark"] .services-list, 
+[data-theme="dark"] .contact-info, 
+[data-theme="dark"] .form-container, 
+[data-theme="dark"] .gallery-item {
+    background: #1e1e1e !important;
+    color: #f4f4f4 !important;
+    border-color: #333333;
+}
+
+[data-theme="dark"] input, 
+[data-theme="dark"] select {
+    background: #1e1e1e !important;
+    color: #f4f4f4 !important;
+    border-color: #333333 !important;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+    background: var(--header-bg);
+    color: var(--text-color);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.3s, border-color 0.3s;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo h1 {
+    color: var(--accent);
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--nav-text);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent);
+}
+
+.theme-btn {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--nav-text);
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.theme-btn:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background: var(--nav-text);
+    transition: 0.3s;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    color: #ffffff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--accent);
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--primary);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #b3922b;
+}
+
+.page-content {
+    padding: 40px 0;
+}
+
+.page-content h2 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.features, .team-grid, .gallery-grid {
+    margin-top: 40px;
+}
+
+.feature-grid, .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.feature-card, .team-card, .services-list, .contact-info, .form-container, .gallery-item {
+    background: var(--card-bg);
+    color: var(--text-color);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.team-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    padding: 10px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 4px;
+}
+
+.service-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.service-item .price {
+    color: var(--accent);
+}
+
+.service-desc {
+    font-size: 0.95rem;
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-color);
+    border-radius: 4px;
+}
+
+.success-msg {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background: var(--header-bg);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--header-bg);
+        text-align: center;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

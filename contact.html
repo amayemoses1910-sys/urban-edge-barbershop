@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Edge Barbershop - Contact</title>
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><h1>Urban Edge</h1></a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark/light mode">🌙</button></li>
+                </ul>
+                <div class="burger" id="burger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h2>Contact & Book an Appointment</h2>
+        <p class="service-desc">Get in touch or book your slot online below.</p>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Visit Us</h3>
+                <p><strong>Address:</strong> 124 High Street, Birmingham, B4 7ET</p>
+                <p><strong>Phone:</strong> 0121 555 0192</p>
+                <p><strong>Hours:</strong> Mon - Sat: 9:00 AM - 7:00 PM</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.3393510572905!2d-1.882011924120389!3d52.47299113970995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4870bb800cd9b871%3A0x74395b7efb878fdf!2s124%20High%20St%2C%20Bordesley%2C%20Birmingham%20B12%200JU!5e0!3m2!1sen!2suk!4v1785924692185!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="form-container">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Select Service</label>
+                        <select id="service" required>
+                            <option value="">--Choose a Service--</option>
+                            <option value="Classic Haircut">Classic Haircut (£25)</option>
+                            <option value="Skin Fade / Taper Fade">Skin Fade / Taper Fade (£30)</option>
+                            <option value="Beard Trim & Hot Towel">Beard Trim & Hot Towel (£20)</option>
+                            <option value="Buzz Cut">Buzz Cut (£18)</option>
+                            <option value="Full VIP Combo">Full VIP Combo (£45)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Appointment Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn">Confirm Booking</button>
+                    <p id="formMessage" class="success-msg"></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Urban Edge Barbershop. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
