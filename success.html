@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Edge Barbershop - Booking Confirmed</title>
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" id="themeColorMeta" content="#111111">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            document.getElementById('themeColorMeta').setAttribute('content', '#1a1a1a');
+        }
+    </script>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><h1>Urban Edge</h1></a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark/light mode">🌙</button></li>
+                </ul>
+                <div class="burger" id="burger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content" style="text-align:center;">
+        <h2>Booking Confirmed 🎉</h2>
+        <p class="service-desc">Your £5 deposit has been received and your appointment is secured.</p>
+        <p>We've sent a confirmation to your email. See you soon!</p>
+        <a href="index.html" class="btn" style="margin-top:20px; display:inline-block;">Back to Home</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Urban Edge Barbershop. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
